@@ -1,0 +1,37 @@
+{
+  "slug": "nexior",
+  "name": "Nexior",
+  "status": "existing",
+  "category": "AI & Creative",
+  "repoUrl": "https://github.com/AceDataCloud/Nexior",
+  "demoUrl": "https://studio.acedata.cloud/",
+  "license": "MIT",
+  "openSourceStatus": "open-source",
+  "maintainer": "AceDataCloud",
+  "paidAlternatives": [
+    "OpenArt",
+    "Adobe Firefly"
+  ],
+  "sourceDirectory": {
+    "name": "Nexior project documentation",
+    "url": "https://github.com/AceDataCloud/Nexior",
+    "slugs": []
+  },
+  "description": "A self-hostable image, video, music, and chat workspace for turning reference assets into visual drafts.",
+  "features": [
+    "Image generation and editing from reference photos",
+    "Web and mobile applications in one source tree",
+    "Docker, hosted web, and local deployment options"
+  ],
+  "limitations": [
+    "Generation calls use a paid external API and do not provide a local inference backend",
+    "The hosted product's site management and gift-card workflows depend on the hosted platform"
+  ],
+  "dependencies": [
+    "Ace Data Cloud API key and generation credits",
+    "Node.js tooling or Docker for self-hosting"
+  ],
+  "vibeCodedEvidence": "unverified",
+  "vibeCodedEvidenceUrl": null,
+  "lastVerified": "2026-12-20"
+}
